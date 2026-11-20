@@ -1,0 +1,10 @@
+{
+  "claude-plugins-official": {
+    "source": {
+      "source": "github",
+      "repo": "anthropics/claude-plugins-official"
+    },
+    "installLocation": "C:\\Users\\Mega-Pc\\OneDrive\\Desktop\\tpsi\\HOME\\.claude-omniroute\\plugins\\marketplaces\\claude-plugins-official",
+    "lastUpdated": "2026-10-30T14:21:46.073Z"
+  }
+}
