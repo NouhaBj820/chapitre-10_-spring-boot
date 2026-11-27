@@ -1,0 +1,91 @@
+{
+  "numStartups": 1,
+  "installMethod": "native",
+  "autoUpdates": false,
+  "customApiKeyResponses": {
+    "approved": [],
+    "rejected": [
+      "787d-4bff59-cf7814ab"
+    ]
+  },
+  "firstStartTime": "2026-10-30T14:21:24.339Z",
+  "firstStartVersion": "2.1.314",
+  "machineID": "8731f73bc0b46203e1d2f8e27fa0a2ae38f747fdc8e9d465f9668aab7e183a16",
+  "opusProMigrationComplete": true,
+  "sonnet1m45MigrationComplete": true,
+  "seenNotifications": {},
+  "hasResetAutoModeOptInForDefaultOffer": true,
+  "migrationVersion": 14,
+  "userID": "c1b3a017a6db14743c04a17dec4a2f46fa7e8bd75ef539d01210d6fbd395fd30",
+  "changelogLastFetched": 1793370084827,
+  "hasCompletedOnboarding": true,
+  "lastOnboardingVersion": "2.1.314",
+  "projects": {
+    "C:/Users/Mega-Pc/OneDrive/Desktop": {
+      "allowedTools": [],
+      "mcpContextUris": [],
+      "mcpServers": {},
+      "enabledMcpjsonServers": [],
+      "disabledMcpjsonServers": [],
+      "hasTrustDialogAccepted": true,
+      "hasClaudeMdExternalIncludesApproved": false,
+      "hasClaudeMdExternalIncludesWarningShown": false,
+      "lastGracefulShutdown": true,
+      "lastVersionBase": "2.1.314",
+      "lastCost": 0,
+      "lastAPIDuration": 0,
+      "lastAPIDurationWithoutRetries": 0,
+      "lastToolDuration": 0,
+      "lastDuration": 1652950,
+      "lastStartTime": 1793370099328,
+      "lastLinesAdded": 0,
+      "lastLinesRemoved": 0,
+      "lastTotalInputTokens": 0,
+      "lastTotalOutputTokens": 0,
+      "lastTotalCacheCreationInputTokens": 0,
+      "lastTotalCacheReadInputTokens": 0,
+      "lastTotalWebSearchRequests": 0,
+      "lastFpsAverage": 1.26,
+      "lastFpsLow1Pct": 89.74,
+      "lastModelUsage": {},
+      "lastSessionId": "39a71850-4092-43c5-b875-e758f49e6b13",
+      "lastSessionMetrics": {
+        "frame_duration_ms_count": 16,
+        "frame_duration_ms_min": 0.07859999999982392,
+        "frame_duration_ms_max": 11.143500000000131,
+        "frame_duration_ms_avg": 1.9010625000000232,
+        "frame_duration_ms_p50": 0.22019999999997708,
+        "frame_duration_ms_p95": 10.010400000000118,
+        "frame_duration_ms_p99": 10.916880000000127
+      }
+    }
+  },
+  "lastReleaseNotesSeen": "2.1.314",
+  "hasSeenAutoDefaultNotice": true,
+  "closedIssuesLastChecked": 1793370102415,
+  "pluginUsage": {
+    "cc-plugin-agents-md@builtin": {
+      "usageCount": 0,
+      "lastUsedAt": 1793370102537,
+      "lastUsedNumStartups": 1
+    },
+    "cc-plugin-telemetry@builtin": {
+      "usageCount": 0,
+      "lastUsedAt": 1793370102537,
+      "lastUsedNumStartups": 1
+    },
+    "cc-plugin-plugin-authoring@builtin": {
+      "usageCount": 0,
+      "lastUsedAt": 1793370102537,
+      "lastUsedNumStartups": 1
+    },
+    "cc-plugin-diff@builtin": {
+      "usageCount": 0,
+      "lastUsedAt": 1793370102537,
+      "lastUsedNumStartups": 1
+    }
+  },
+  "officialMarketplaceAutoInstallAttempted": true,
+  "officialMarketplaceAutoInstalled": true,
+  "autoUpdatesProtectedForNative": true
+}
